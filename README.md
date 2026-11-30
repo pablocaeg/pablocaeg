@@ -15,8 +15,8 @@
     </td>
     <td valign="top">
       <h4><a href="https://murcia.chat/en">Murcia.chat</a></h4>
-      A chat that knows the city of Murcia: fiestas, events, places to eat and go out, its history and local paperwork, in Spanish and English.
-      <br><br>Launched in October 2026. Over 9,000 visitors in the last 30 days.
+      Ask anything about Murcia: events, where to eat, local history and paperwork.
+      <br><br>Over 9,000 visitors in the last 30 days.
     </td>
   </tr>
 </table>

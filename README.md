@@ -1,5 +1,3 @@
-### Building...
-
 <table>
   <tr>
     <td width="44%" valign="top">

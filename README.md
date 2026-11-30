@@ -7,7 +7,8 @@
     </td>
     <td valign="top">
       <h4><a href="https://github.com/pablocaeg/sloptotal">SlopTotal</a> <a href="https://github.com/pablocaeg/sloptotal"><img src="https://img.shields.io/github/stars/pablocaeg/sloptotal?style=social" alt="GitHub stars" align="right"></a></h4>
-      Almost 13,000 visitors to <a href="https://sloptotal.com">sloptotal.com</a> in the last 30 days.
+      Paste a text and find out if AI wrote it. Free and open source: it runs 23 AI detectors and combines them into one score.
+      <br><br>158 stars, 49 forks and 31 outside contributors. Almost 13,000 visitors to <a href="https://sloptotal.com">sloptotal.com</a> in the last 30 days.
     </td>
   </tr>
   <tr>
